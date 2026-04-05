@@ -1,0 +1,1245 @@
+[
+  {
+    "name": "Lead",
+    "category": "harmful",
+    "effects": "Neurotoxin; cognitive impairment.",
+    "safe_limit_mg": 0.01,
+    "severity": "High",
+    "typical_uses": [
+      "batteries",
+      "paint"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Lead",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/GHS-pictogram-skull.svg"
+  },
+  {
+    "name": "Mercury",
+    "category": "harmful",
+    "effects": "Neurotoxin; kidney and CNS damage.",
+    "safe_limit_mg": 0.002,
+    "severity": "High",
+    "typical_uses": [
+      "thermometers",
+      "fluorescent lamps"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Mercury",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/GHS-pictogram-skull.svg"
+  },
+  {
+    "name": "Arsenic",
+    "category": "harmful",
+    "effects": "Carcinogen; skin and bladder cancer.",
+    "safe_limit_mg": 0.01,
+    "severity": "High",
+    "typical_uses": [
+      "pesticides",
+      "pressure-treated wood"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Arsenic",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/GHS-pictogram-skull.svg"
+  },
+  {
+    "name": "Cadmium",
+    "category": "harmful",
+    "effects": "Nephrotoxin; bone demineralization.",
+    "safe_limit_mg": 0.005,
+    "severity": "High",
+    "typical_uses": [
+      "batteries",
+      "pigments"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Cadmium",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/GHS-pictogram-skull.svg"
+  },
+  {
+    "name": "Chromium(VI)",
+    "category": "harmful",
+    "effects": "Carcinogen; respiratory cancer.",
+    "safe_limit_mg": 0.0005,
+    "severity": "High",
+    "typical_uses": [
+      "chrome plating",
+      "pigments"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Chromium(VI)",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/GHS-pictogram-skull.svg"
+  },
+  {
+    "name": "Nickel",
+    "category": "harmful",
+    "effects": "Allergen; potential carcinogen.",
+    "safe_limit_mg": 0.2,
+    "severity": "High",
+    "typical_uses": [
+      "alloys",
+      "plating"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Nickel",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/GHS-pictogram-skull.svg"
+  },
+  {
+    "name": "Benzene",
+    "category": "harmful",
+    "effects": "Carcinogen; causes leukemia.",
+    "safe_limit_mg": 0.005,
+    "severity": "High",
+    "typical_uses": [
+      "solvents",
+      "gasoline"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Benzene",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/GHS-pictogram-skull.svg"
+  },
+  {
+    "name": "Toluene",
+    "category": "harmful",
+    "effects": "Neurotoxin; CNS effects.",
+    "safe_limit_mg": 1.0,
+    "severity": "High",
+    "typical_uses": [
+      "solvents",
+      "paints"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Toluene",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/GHS-pictogram-skull.svg"
+  },
+  {
+    "name": "Xylene",
+    "category": "harmful",
+    "effects": "Neurotoxin; CNS effects.",
+    "safe_limit_mg": 10.0,
+    "severity": "High",
+    "typical_uses": [
+      "solvents",
+      "paints"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Xylene",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/GHS-pictogram-skull.svg"
+  },
+  {
+    "name": "Styrene",
+    "category": "harmful",
+    "effects": "Possible carcinogen; CNS effects.",
+    "safe_limit_mg": 0.1,
+    "severity": "High",
+    "typical_uses": [
+      "plastics",
+      "resins"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Styrene",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/GHS-pictogram-skull.svg"
+  },
+  {
+    "name": "Hydrogen sulfide",
+    "category": "harmful",
+    "effects": "Highly toxic gas; respiratory paralysis at high doses.",
+    "safe_limit_mg": 0.01,
+    "severity": "High",
+    "typical_uses": [
+      "petroleum refining",
+      "natural gas impurity"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Hydrogen%20sulfide",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/GHS-pictogram-skull.svg"
+  },
+  {
+    "name": "Formaldehyde",
+    "category": "harmful",
+    "effects": "Carcinogen; respiratory irritation.",
+    "safe_limit_mg": 0.1,
+    "severity": "High",
+    "typical_uses": [
+      "adhesives",
+      "preservatives"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Formaldehyde",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/GHS-pictogram-skull.svg"
+  },
+  {
+    "name": "Acetaldehyde",
+    "category": "harmful",
+    "effects": "Probable carcinogen; irritant.",
+    "safe_limit_mg": 0.1,
+    "severity": "High",
+    "typical_uses": [
+      "solvents",
+      "flavoring byproduct"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Acetaldehyde",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/GHS-pictogram-skull.svg"
+  },
+  {
+    "name": "1,3-Butadiene",
+    "category": "harmful",
+    "effects": "Carcinogen; hematopoietic effects.",
+    "safe_limit_mg": 0.004,
+    "severity": "High",
+    "typical_uses": [
+      "synthetic rubber"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=1,3-Butadiene",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/GHS-pictogram-skull.svg"
+  },
+  {
+    "name": "Vinyl chloride",
+    "category": "harmful",
+    "effects": "Carcinogen; liver angiosarcoma.",
+    "safe_limit_mg": 0.002,
+    "severity": "High",
+    "typical_uses": [
+      "PVC production"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Vinyl%20chloride",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/GHS-pictogram-skull.svg"
+  },
+  {
+    "name": "Ethylene oxide",
+    "category": "harmful",
+    "effects": "Carcinogen; mutagen.",
+    "safe_limit_mg": 0.001,
+    "severity": "High",
+    "typical_uses": [
+      "sterilant",
+      "fumigant"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Ethylene%20oxide",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/GHS-pictogram-skull.svg"
+  },
+  {
+    "name": "Acrylamide",
+    "category": "harmful",
+    "effects": "Carcinogen; neurotoxin.",
+    "safe_limit_mg": 0.12,
+    "severity": "High",
+    "typical_uses": [
+      "food processing byproduct",
+      "grouts"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Acrylamide",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/GHS-pictogram-skull.svg"
+  },
+  {
+    "name": "1,4-Dioxane",
+    "category": "harmful",
+    "effects": "Carcinogen; liver/kidney damage.",
+    "safe_limit_mg": 0.001,
+    "severity": "High",
+    "typical_uses": [
+      "solvent",
+      "contaminant in SLES"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=1,4-Dioxane",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/GHS-pictogram-skull.svg"
+  },
+  {
+    "name": "Trichloroethylene",
+    "category": "harmful",
+    "effects": "Carcinogen; kidney cancer.",
+    "safe_limit_mg": 0.005,
+    "severity": "High",
+    "typical_uses": [
+      "degreaser",
+      "solvent"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Trichloroethylene",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/GHS-pictogram-skull.svg"
+  },
+  {
+    "name": "Perchloroethylene",
+    "category": "harmful",
+    "effects": "Probable carcinogen; neurotoxin.",
+    "safe_limit_mg": 0.005,
+    "severity": "High",
+    "typical_uses": [
+      "dry cleaning"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Perchloroethylene",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/GHS-pictogram-skull.svg"
+  },
+  {
+    "name": "Carbon tetrachloride",
+    "category": "harmful",
+    "effects": "Hepatotoxin; probable carcinogen.",
+    "safe_limit_mg": 0.001,
+    "severity": "High",
+    "typical_uses": [
+      "solvent (historic)"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Carbon%20tetrachloride",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/GHS-pictogram-skull.svg"
+  },
+  {
+    "name": "Chloroform",
+    "category": "harmful",
+    "effects": "Hepatotoxic; probable carcinogen.",
+    "safe_limit_mg": 0.07,
+    "severity": "High",
+    "typical_uses": [
+      "solvent",
+      "byproduct"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Chloroform",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/GHS-pictogram-skull.svg"
+  },
+  {
+    "name": "Methanol",
+    "category": "harmful",
+    "effects": "Toxic; blindness risk.",
+    "safe_limit_mg": 200.0,
+    "severity": "High",
+    "typical_uses": [
+      "solvent",
+      "fuel"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Methanol",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/GHS-pictogram-skull.svg"
+  },
+  {
+    "name": "Ethylene glycol",
+    "category": "harmful",
+    "effects": "Nephrotoxic; CNS depression.",
+    "safe_limit_mg": 100.0,
+    "severity": "High",
+    "typical_uses": [
+      "antifreeze"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Ethylene%20glycol",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/GHS-pictogram-skull.svg"
+  },
+  {
+    "name": "Diethylene glycol",
+    "category": "harmful",
+    "effects": "Nephrotoxic; metabolic acidosis.",
+    "safe_limit_mg": 50.0,
+    "severity": "High",
+    "typical_uses": [
+      "solvent",
+      "contaminant"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Diethylene%20glycol",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/GHS-pictogram-skull.svg"
+  },
+  {
+    "name": "Phenol",
+    "category": "harmful",
+    "effects": "Corrosive; systemic toxicity.",
+    "safe_limit_mg": 5.0,
+    "severity": "High",
+    "typical_uses": [
+      "resins",
+      "disinfectants"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Phenol",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/GHS-pictogram-skull.svg"
+  },
+  {
+    "name": "Aniline",
+    "category": "harmful",
+    "effects": "Methemoglobinemia; toxic.",
+    "safe_limit_mg": 0.5,
+    "severity": "High",
+    "typical_uses": [
+      "dyes",
+      "rubber"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Aniline",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/GHS-pictogram-skull.svg"
+  },
+  {
+    "name": "Nitrobenzene",
+    "category": "harmful",
+    "effects": "Methemoglobinemia; toxic.",
+    "safe_limit_mg": 0.1,
+    "severity": "High",
+    "typical_uses": [
+      "polish",
+      "dye intermediate"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Nitrobenzene",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/GHS-pictogram-skull.svg"
+  },
+  {
+    "name": "Benzo[a]pyrene",
+    "category": "harmful",
+    "effects": "Carcinogenic PAH.",
+    "safe_limit_mg": 0.0007,
+    "severity": "High",
+    "typical_uses": [
+      "combustion byproduct"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Benzo[a]pyrene",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/GHS-pictogram-skull.svg"
+  },
+  {
+    "name": "Asbestos",
+    "category": "harmful",
+    "effects": "Carcinogen; mesothelioma.",
+    "safe_limit_mg": 0.0,
+    "severity": "High",
+    "typical_uses": [
+      "insulation (historic)"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Asbestos",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/GHS-pictogram-skull.svg"
+  },
+  {
+    "name": "Silica (crystalline)",
+    "category": "harmful",
+    "effects": "Carcinogen; silicosis.",
+    "safe_limit_mg": 0.05,
+    "severity": "High",
+    "typical_uses": [
+      "construction",
+      "mining"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Silica%20(crystalline)",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/GHS-pictogram-skull.svg"
+  },
+  {
+    "name": "Beryllium",
+    "category": "harmful",
+    "effects": "Carcinogen; chronic beryllium disease.",
+    "safe_limit_mg": 0.0004,
+    "severity": "High",
+    "typical_uses": [
+      "aerospace",
+      "electronics"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Beryllium",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/GHS-pictogram-skull.svg"
+  },
+  {
+    "name": "PCBs",
+    "category": "harmful",
+    "effects": "Carcinogenic; endocrine effects.",
+    "safe_limit_mg": 0.0,
+    "severity": "High",
+    "typical_uses": [
+      "coolants",
+      "transformers"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=PCBs",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/GHS-pictogram-skull.svg"
+  },
+  {
+    "name": "Dioxins",
+    "category": "harmful",
+    "effects": "Carcinogenic; developmental toxicity.",
+    "safe_limit_mg": 0.0,
+    "severity": "High",
+    "typical_uses": [
+      "combustion byproduct"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Dioxins",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/GHS-pictogram-skull.svg"
+  },
+  {
+    "name": "PFOA",
+    "category": "harmful",
+    "effects": "PFAS; cancer & lipid changes.",
+    "safe_limit_mg": 7e-05,
+    "severity": "High",
+    "typical_uses": [
+      "non-stick coatings"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=PFOA",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/GHS-pictogram-skull.svg"
+  },
+  {
+    "name": "PFOS",
+    "category": "harmful",
+    "effects": "PFAS; thyroid & liver effects.",
+    "safe_limit_mg": 7e-05,
+    "severity": "High",
+    "typical_uses": [
+      "firefighting foam"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=PFOS",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/GHS-pictogram-skull.svg"
+  },
+  {
+    "name": "DDT",
+    "category": "harmful",
+    "effects": "Carcinogen; endocrine disruptor.",
+    "safe_limit_mg": 0.0,
+    "severity": "High",
+    "typical_uses": [
+      "insecticide (banned)"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=DDT",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/GHS-pictogram-skull.svg"
+  },
+  {
+    "name": "Dieldrin",
+    "category": "harmful",
+    "effects": "Neurotoxin; persistent pollutant.",
+    "safe_limit_mg": 0.0,
+    "severity": "High",
+    "typical_uses": [
+      "insecticide (banned)"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Dieldrin",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/GHS-pictogram-skull.svg"
+  },
+  {
+    "name": "Aldrin",
+    "category": "harmful",
+    "effects": "Neurotoxin; persistent pollutant.",
+    "safe_limit_mg": 0.0,
+    "severity": "High",
+    "typical_uses": [
+      "insecticide (banned)"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Aldrin",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/GHS-pictogram-skull.svg"
+  },
+  {
+    "name": "Endrin",
+    "category": "harmful",
+    "effects": "Neurotoxin; persistent pollutant.",
+    "safe_limit_mg": 0.0,
+    "severity": "High",
+    "typical_uses": [
+      "insecticide (banned)"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Endrin",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/GHS-pictogram-skull.svg"
+  },
+  {
+    "name": "Lindane",
+    "category": "harmful",
+    "effects": "Carcinogen; neurotoxin.",
+    "safe_limit_mg": 0.0002,
+    "severity": "High",
+    "typical_uses": [
+      "insecticide (restricted)"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Lindane",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/GHS-pictogram-skull.svg"
+  },
+  {
+    "name": "Chlordane",
+    "category": "harmful",
+    "effects": "Carcinogen; neurotoxin.",
+    "safe_limit_mg": 0.002,
+    "severity": "High",
+    "typical_uses": [
+      "insecticide (banned)"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Chlordane",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/GHS-pictogram-skull.svg"
+  },
+  {
+    "name": "Heptachlor",
+    "category": "harmful",
+    "effects": "Carcinogen; endocrine effects.",
+    "safe_limit_mg": 0.0004,
+    "severity": "High",
+    "typical_uses": [
+      "insecticide (banned)"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Heptachlor",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/GHS-pictogram-skull.svg"
+  },
+  {
+    "name": "Atrazine",
+    "category": "harmful",
+    "effects": "Endocrine disruptor; reproductive effects.",
+    "safe_limit_mg": 0.003,
+    "severity": "High",
+    "typical_uses": [
+      "herbicide"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Atrazine",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/GHS-pictogram-skull.svg"
+  },
+  {
+    "name": "Chlorpyrifos",
+    "category": "harmful",
+    "effects": "Neurotoxin; developmental effects.",
+    "safe_limit_mg": 0.003,
+    "severity": "High",
+    "typical_uses": [
+      "insecticide"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Chlorpyrifos",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/GHS-pictogram-skull.svg"
+  },
+  {
+    "name": "Paraquat",
+    "category": "harmful",
+    "effects": "Highly toxic; pulmonary fibrosis.",
+    "safe_limit_mg": 0.001,
+    "severity": "High",
+    "typical_uses": [
+      "herbicide"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Paraquat",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/GHS-pictogram-skull.svg"
+  },
+  {
+    "name": "Glyphosate",
+    "category": "harmful",
+    "effects": "Controversial; potential carcinogen.",
+    "safe_limit_mg": 0.7,
+    "severity": "High",
+    "typical_uses": [
+      "herbicide"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Glyphosate",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/GHS-pictogram-skull.svg"
+  },
+  {
+    "name": "Hexachlorobenzene",
+    "category": "harmful",
+    "effects": "Carcinogen; porphyria.",
+    "safe_limit_mg": 0.001,
+    "severity": "High",
+    "typical_uses": [
+      "fungicide (banned)"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Hexachlorobenzene",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/GHS-pictogram-skull.svg"
+  },
+  {
+    "name": "Toxaphene",
+    "category": "harmful",
+    "effects": "Carcinogen; neurotoxin.",
+    "safe_limit_mg": 0.0,
+    "severity": "High",
+    "typical_uses": [
+      "insecticide (banned)"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Toxaphene",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/GHS-pictogram-skull.svg"
+  },
+  {
+    "name": "Vinyl acetate",
+    "category": "harmful",
+    "effects": "Irritant; potential carcinogen.",
+    "safe_limit_mg": 0.2,
+    "severity": "High",
+    "typical_uses": [
+      "polymer production"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Vinyl%20acetate",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/GHS-pictogram-skull.svg"
+  },
+  {
+    "name": "Methylparaben",
+    "category": "questionable",
+    "effects": "Paraben; potential endocrine effects.",
+    "safe_limit_mg": 10.0,
+    "severity": "Medium",
+    "typical_uses": [
+      "cosmetics",
+      "preservative"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Methylparaben",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/GHS-pictogram-exclam.svg"
+  },
+  {
+    "name": "Propylparaben",
+    "category": "questionable",
+    "effects": "Paraben; potential endocrine effects.",
+    "safe_limit_mg": 10.0,
+    "severity": "Medium",
+    "typical_uses": [
+      "cosmetics",
+      "preservative"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Propylparaben",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/GHS-pictogram-exclam.svg"
+  },
+  {
+    "name": "Butylparaben",
+    "category": "questionable",
+    "effects": "Paraben; potential endocrine effects.",
+    "safe_limit_mg": 10.0,
+    "severity": "Medium",
+    "typical_uses": [
+      "cosmetics",
+      "preservative"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Butylparaben",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/GHS-pictogram-exclam.svg"
+  },
+  {
+    "name": "Ethylparaben",
+    "category": "questionable",
+    "effects": "Paraben; potential endocrine effects.",
+    "safe_limit_mg": 10.0,
+    "severity": "Medium",
+    "typical_uses": [
+      "cosmetics",
+      "preservative"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Ethylparaben",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/GHS-pictogram-exclam.svg"
+  },
+  {
+    "name": "DEP (Diethyl phthalate)",
+    "category": "questionable",
+    "effects": "Phthalate; reproductive concerns.",
+    "safe_limit_mg": 1.0,
+    "severity": "Medium",
+    "typical_uses": [
+      "fragrance carrier"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=DEP%20(Diethyl%20phthalate)",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/GHS-pictogram-exclam.svg"
+  },
+  {
+    "name": "DBP (Dibutyl phthalate)",
+    "category": "questionable",
+    "effects": "Phthalate; reproductive toxicity.",
+    "safe_limit_mg": 0.5,
+    "severity": "Medium",
+    "typical_uses": [
+      "nail products"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=DBP%20(Dibutyl%20phthalate)",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/GHS-pictogram-exclam.svg"
+  },
+  {
+    "name": "DEHP (Di(2-ethylhexyl) phthalate)",
+    "category": "questionable",
+    "effects": "Phthalate; endocrine concerns.",
+    "safe_limit_mg": 0.05,
+    "severity": "Medium",
+    "typical_uses": [
+      "plastics"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=DEHP%20(Di(2-ethylhexyl)%20phthalate)",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/GHS-pictogram-exclam.svg"
+  },
+  {
+    "name": "Triclosan",
+    "category": "questionable",
+    "effects": "Antimicrobial; resistance, endocrine concerns.",
+    "safe_limit_mg": 0.5,
+    "severity": "Medium",
+    "typical_uses": [
+      "soaps",
+      "toothpaste"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Triclosan",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/GHS-pictogram-exclam.svg"
+  },
+  {
+    "name": "Triclocarban",
+    "category": "questionable",
+    "effects": "Antimicrobial; endocrine concerns.",
+    "safe_limit_mg": 0.5,
+    "severity": "Medium",
+    "typical_uses": [
+      "soaps"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Triclocarban",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/GHS-pictogram-exclam.svg"
+  },
+  {
+    "name": "Oxybenzone",
+    "category": "questionable",
+    "effects": "UV filter; endocrine & allergy concerns.",
+    "safe_limit_mg": 50.0,
+    "severity": "Medium",
+    "typical_uses": [
+      "sunscreen"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Oxybenzone",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/GHS-pictogram-exclam.svg"
+  },
+  {
+    "name": "Octinoxate",
+    "category": "questionable",
+    "effects": "UV filter; endocrine concerns.",
+    "safe_limit_mg": 100.0,
+    "severity": "Medium",
+    "typical_uses": [
+      "sunscreen"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Octinoxate",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/GHS-pictogram-exclam.svg"
+  },
+  {
+    "name": "Homosalate",
+    "category": "questionable",
+    "effects": "UV filter; endocrine concerns.",
+    "safe_limit_mg": 100.0,
+    "severity": "Medium",
+    "typical_uses": [
+      "sunscreen"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Homosalate",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/GHS-pictogram-exclam.svg"
+  },
+  {
+    "name": "Octocrylene",
+    "category": "questionable",
+    "effects": "UV filter; allergen; benzophenone impurity.",
+    "safe_limit_mg": 100.0,
+    "severity": "Medium",
+    "typical_uses": [
+      "sunscreen"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Octocrylene",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/GHS-pictogram-exclam.svg"
+  },
+  {
+    "name": "Phenoxyethanol",
+    "category": "questionable",
+    "effects": "Preservative; irritation at high doses.",
+    "safe_limit_mg": 25.0,
+    "severity": "Medium",
+    "typical_uses": [
+      "cosmetics"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Phenoxyethanol",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/GHS-pictogram-exclam.svg"
+  },
+  {
+    "name": "Sodium Lauryl Sulfate (SLS)",
+    "category": "questionable",
+    "effects": "Irritant; surfactant.",
+    "safe_limit_mg": 50.0,
+    "severity": "Medium",
+    "typical_uses": [
+      "shampoo",
+      "cleanser"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Sodium%20Lauryl%20Sulfate%20(SLS)",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/GHS-pictogram-exclam.svg"
+  },
+  {
+    "name": "Sodium Laureth Sulfate (SLES)",
+    "category": "questionable",
+    "effects": "Irritant; 1,4-dioxane contaminant risk.",
+    "safe_limit_mg": 100.0,
+    "severity": "Medium",
+    "typical_uses": [
+      "shampoo"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Sodium%20Laureth%20Sulfate%20(SLES)",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/GHS-pictogram-exclam.svg"
+  },
+  {
+    "name": "Titanium dioxide (inhaled)",
+    "category": "questionable",
+    "effects": "Inhalation hazard; topical generally safe.",
+    "safe_limit_mg": 100.0,
+    "severity": "Medium",
+    "typical_uses": [
+      "pigment",
+      "sunscreen"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Titanium%20dioxide%20(inhaled)",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/GHS-pictogram-exclam.svg"
+  },
+  {
+    "name": "Talc",
+    "category": "questionable",
+    "effects": "Contamination risk with asbestos.",
+    "safe_limit_mg": 100.0,
+    "severity": "Medium",
+    "typical_uses": [
+      "powders"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Talc",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/GHS-pictogram-exclam.svg"
+  },
+  {
+    "name": "Mineral oil (untreated)",
+    "category": "questionable",
+    "effects": "PAH contamination risk.",
+    "safe_limit_mg": 100.0,
+    "severity": "Medium",
+    "typical_uses": [
+      "lotions"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Mineral%20oil%20(untreated)",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/GHS-pictogram-exclam.svg"
+  },
+  {
+    "name": "PEGs (Polyethylene glycols)",
+    "category": "questionable",
+    "effects": "Impurity concerns (ethylene oxide, 1,4-dioxane).",
+    "safe_limit_mg": 100.0,
+    "severity": "Medium",
+    "typical_uses": [
+      "cosmetics"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=PEGs%20(Polyethylene%20glycols)",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/GHS-pictogram-exclam.svg"
+  },
+  {
+    "name": "Polysorbate 80",
+    "category": "questionable",
+    "effects": "Possible allergen; impurity concerns.",
+    "safe_limit_mg": 100.0,
+    "severity": "Medium",
+    "typical_uses": [
+      "emulsifier"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Polysorbate%2080",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/GHS-pictogram-exclam.svg"
+  },
+  {
+    "name": "EDTA (Disodium EDTA)",
+    "category": "questionable",
+    "effects": "Generally safe; eco toxicity concerns.",
+    "safe_limit_mg": 100.0,
+    "severity": "Medium",
+    "typical_uses": [
+      "chelating agent"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=EDTA%20(Disodium%20EDTA)",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/GHS-pictogram-exclam.svg"
+  },
+  {
+    "name": "BHA (Butylated hydroxyanisole)",
+    "category": "questionable",
+    "effects": "Possible carcinogen; endocrine concerns.",
+    "safe_limit_mg": 0.5,
+    "severity": "Medium",
+    "typical_uses": [
+      "preservative"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=BHA%20(Butylated%20hydroxyanisole)",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/GHS-pictogram-exclam.svg"
+  },
+  {
+    "name": "BHT (Butylated hydroxytoluene)",
+    "category": "questionable",
+    "effects": "Possible endocrine effects.",
+    "safe_limit_mg": 0.5,
+    "severity": "Medium",
+    "typical_uses": [
+      "preservative"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=BHT%20(Butylated%20hydroxytoluene)",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/GHS-pictogram-exclam.svg"
+  },
+  {
+    "name": "DMDM Hydantoin",
+    "category": "questionable",
+    "effects": "Formaldehyde-releasing preservative.",
+    "safe_limit_mg": 10.0,
+    "severity": "Medium",
+    "typical_uses": [
+      "shampoo"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=DMDM%20Hydantoin",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/GHS-pictogram-exclam.svg"
+  },
+  {
+    "name": "Imidazolidinyl urea",
+    "category": "questionable",
+    "effects": "Formaldehyde-releasing preservative.",
+    "safe_limit_mg": 10.0,
+    "severity": "Medium",
+    "typical_uses": [
+      "cosmetics"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Imidazolidinyl%20urea",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/GHS-pictogram-exclam.svg"
+  },
+  {
+    "name": "Quaternium-15",
+    "category": "questionable",
+    "effects": "Formaldehyde-releasing preservative.",
+    "safe_limit_mg": 10.0,
+    "severity": "Medium",
+    "typical_uses": [
+      "cosmetics"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Quaternium-15",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/GHS-pictogram-exclam.svg"
+  },
+  {
+    "name": "Aluminum chlorohydrate",
+    "category": "questionable",
+    "effects": "Deodorant antiperspirant; debated risks.",
+    "safe_limit_mg": 1.0,
+    "severity": "Medium",
+    "typical_uses": [
+      "antiperspirant"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Aluminum%20chlorohydrate",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/GHS-pictogram-exclam.svg"
+  },
+  {
+    "name": "Fragrance (Parfum)",
+    "category": "questionable",
+    "effects": "Undisclosed mixture; allergy concerns.",
+    "safe_limit_mg": 100.0,
+    "severity": "Medium",
+    "typical_uses": [
+      "cosmetics"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Fragrance%20(Parfum)",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/GHS-pictogram-exclam.svg"
+  },
+  {
+    "name": "Sodium benzoate",
+    "category": "questionable",
+    "effects": "Generally safe; benzene risk with vitamin C.",
+    "safe_limit_mg": 500.0,
+    "severity": "Medium",
+    "typical_uses": [
+      "food preservative"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Sodium%20benzoate",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/GHS-pictogram-exclam.svg"
+  },
+  {
+    "name": "Water",
+    "category": "safe",
+    "effects": "Essential solvent; safe.",
+    "safe_limit_mg": 100000.0,
+    "severity": "Low",
+    "typical_uses": [
+      "diluent",
+      "solvent"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Water",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Leaf_icon_02.svg"
+  },
+  {
+    "name": "Glycerin",
+    "category": "safe",
+    "effects": "Humectant; safe.",
+    "safe_limit_mg": 10000.0,
+    "severity": "Low",
+    "typical_uses": [
+      "moisturizer",
+      "food additive"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Glycerin",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Leaf_icon_02.svg"
+  },
+  {
+    "name": "Citric acid",
+    "category": "safe",
+    "effects": "Natural acid; safe.",
+    "safe_limit_mg": 500.0,
+    "severity": "Low",
+    "typical_uses": [
+      "food additive",
+      "cleaner"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Citric%20acid",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Leaf_icon_02.svg"
+  },
+  {
+    "name": "Ascorbic acid (Vitamin C)",
+    "category": "safe",
+    "effects": "Antioxidant; safe.",
+    "safe_limit_mg": 2000.0,
+    "severity": "Low",
+    "typical_uses": [
+      "supplement",
+      "cosmetics"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Ascorbic%20acid%20(Vitamin%20C)",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Leaf_icon_02.svg"
+  },
+  {
+    "name": "Tocopherol (Vitamin E)",
+    "category": "safe",
+    "effects": "Antioxidant; safe.",
+    "safe_limit_mg": 1000.0,
+    "severity": "Low",
+    "typical_uses": [
+      "cosmetics",
+      "food"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Tocopherol%20(Vitamin%20E)",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Leaf_icon_02.svg"
+  },
+  {
+    "name": "Hyaluronic acid",
+    "category": "safe",
+    "effects": "Humectant; safe.",
+    "safe_limit_mg": 1000.0,
+    "severity": "Low",
+    "typical_uses": [
+      "cosmetics"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Hyaluronic%20acid",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Leaf_icon_02.svg"
+  },
+  {
+    "name": "Panthenol (Provitamin B5)",
+    "category": "safe",
+    "effects": "Moisturizer; safe.",
+    "safe_limit_mg": 1000.0,
+    "severity": "Low",
+    "typical_uses": [
+      "cosmetics"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Panthenol%20(Provitamin%20B5)",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Leaf_icon_02.svg"
+  },
+  {
+    "name": "Niacinamide (Vitamin B3)",
+    "category": "safe",
+    "effects": "Skin conditioning; safe.",
+    "safe_limit_mg": 1000.0,
+    "severity": "Low",
+    "typical_uses": [
+      "cosmetics"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Niacinamide%20(Vitamin%20B3)",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Leaf_icon_02.svg"
+  },
+  {
+    "name": "Allantoin",
+    "category": "safe",
+    "effects": "Soothing agent; safe.",
+    "safe_limit_mg": 1000.0,
+    "severity": "Low",
+    "typical_uses": [
+      "cosmetics"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Allantoin",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Leaf_icon_02.svg"
+  },
+  {
+    "name": "Aloe vera extract",
+    "category": "safe",
+    "effects": "Soothing botanical; safe.",
+    "safe_limit_mg": 5000.0,
+    "severity": "Low",
+    "typical_uses": [
+      "cosmetics"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Aloe%20vera%20extract",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Leaf_icon_02.svg"
+  },
+  {
+    "name": "Shea butter",
+    "category": "safe",
+    "effects": "Emollient; safe.",
+    "safe_limit_mg": 10000.0,
+    "severity": "Low",
+    "typical_uses": [
+      "cosmetics"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Shea%20butter",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Leaf_icon_02.svg"
+  },
+  {
+    "name": "Cocoa butter",
+    "category": "safe",
+    "effects": "Emollient; safe.",
+    "safe_limit_mg": 10000.0,
+    "severity": "Low",
+    "typical_uses": [
+      "cosmetics"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Cocoa%20butter",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Leaf_icon_02.svg"
+  },
+  {
+    "name": "Jojoba oil",
+    "category": "safe",
+    "effects": "Emollient; safe.",
+    "safe_limit_mg": 10000.0,
+    "severity": "Low",
+    "typical_uses": [
+      "cosmetics"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Jojoba%20oil",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Leaf_icon_02.svg"
+  },
+  {
+    "name": "Squalane",
+    "category": "safe",
+    "effects": "Emollient; safe.",
+    "safe_limit_mg": 10000.0,
+    "severity": "Low",
+    "typical_uses": [
+      "cosmetics"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Squalane",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Leaf_icon_02.svg"
+  },
+  {
+    "name": "Beeswax",
+    "category": "safe",
+    "effects": "Structurant; safe.",
+    "safe_limit_mg": 10000.0,
+    "severity": "Low",
+    "typical_uses": [
+      "balms",
+      "cosmetics"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Beeswax",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Leaf_icon_02.svg"
+  },
+  {
+    "name": "Lactic acid",
+    "category": "safe",
+    "effects": "AHA; safe at cosmetic levels.",
+    "safe_limit_mg": 1000.0,
+    "severity": "Low",
+    "typical_uses": [
+      "exfoliant"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Lactic%20acid",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Leaf_icon_02.svg"
+  },
+  {
+    "name": "Sodium chloride",
+    "category": "safe",
+    "effects": "Electrolyte; safe.",
+    "safe_limit_mg": 2300.0,
+    "severity": "Low",
+    "typical_uses": [
+      "food",
+      "cosmetics"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Sodium%20chloride",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Leaf_icon_02.svg"
+  },
+  {
+    "name": "Acetic acid (vinegar)",
+    "category": "safe",
+    "effects": "Dilute acid; safe.",
+    "safe_limit_mg": 1000.0,
+    "severity": "Low",
+    "typical_uses": [
+      "food",
+      "cleaner"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Acetic%20acid%20(vinegar)",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Leaf_icon_02.svg"
+  },
+  {
+    "name": "Caffeine",
+    "category": "safe",
+    "effects": "Stimulant; generally safe.",
+    "safe_limit_mg": 400.0,
+    "severity": "Low",
+    "typical_uses": [
+      "beverages",
+      "cosmetics"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Caffeine",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Leaf_icon_02.svg"
+  },
+  {
+    "name": "Sodium bicarbonate",
+    "category": "safe",
+    "effects": "Alkaline salt; safe.",
+    "safe_limit_mg": 5000.0,
+    "severity": "Low",
+    "typical_uses": [
+      "baking",
+      "deodorant"
+    ],
+    "source_url": "https://pubchem.ncbi.nlm.nih.gov/#query=Sodium%20bicarbonate",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Leaf_icon_02.svg"
+  }
+]
